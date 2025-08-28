@@ -1,0 +1,33 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="forms.controller.Form"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    
+    <form:SimpleForm  editable="true">
+
+
+    <Label text="Name" />
+    <Input value="{/form/name}" placeholder="Enter name" width="20%" />
+
+    <Label text="Age" />
+    <Input value="{/form/age}" placeholder="Enter age" width="20%"/>
+
+    <Label text="Department" />
+    <Select selectedKey="{/form/department}" width="20%">
+    <items>
+    <core:Item key="it" text="IT"></core:Item>
+    <core:Item key="HR" text="HR"></core:Item>
+    <core:Item key="Finance" text="Finance"></core:Item>
+    <!-- <core:Item text="IT"></core:Item> -->
+    </items>
+    </Select>
+    
+    <Label text="Date of Joining"/>
+    <DatePicker value="{/form/dateofjoining}" displayFormat="yyyy-mm-dd" width="30%"></DatePicker>
+    <Label />
+    <HBox justifyContent="Start" width="35%">
+    <Button text="Save" press="onsave" type="Emphasized" ></Button>
+    </HBox>
+    </form:SimpleForm>
+    
+</mvc:View>
